@@ -1,0 +1,232 @@
+/* Wrapper */
+.wrapper {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Slide container */
+.homm_1 {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Background image */
+.HomeA_dd1 {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform: scale(1.05);
+  filter: brightness(0.85);
+  transition: transform 6s ease, filter 1s ease;
+}
+
+/* Hover zoom */
+.homm_1:hover .HomeA_dd1 {
+  transform: scale(1.1);
+  filter: brightness(0.95);
+}
+
+/* Content layer */
+.HomeA_dd2 {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+text-shadow:4px 2px 1px #0804dbb6 ;
+  animation: contentFade 1.2s ease forwards;
+  padding: 0 20px;
+}
+
+/* Text animation */
+@keyframes contentFade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading */
+.textA {
+  font-size: 60px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  transition: transform 0.4s ease, text-shadow 0.4s ease;
+}
+
+.homm_1:hover .textA {
+  transform: translateY(-6px);
+  text-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Paragraph */
+.textB {
+  font-size: 30px;
+  max-width: 70%;
+  margin-bottom: 10px;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.homm_1:hover .textB {
+  transform: translateY(-4px);
+  opacity: 0.95;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  height: 52px;
+  width: 260px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  font-size: 22px;
+  border: 2px solid rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Button hover */
+button:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.45);
+}
+
+/* Button click */
+button:active {
+  transform: translateY(-1px);
+}
+
+/* Slick dots fix */
+.slick-dots {
+  bottom: 20px;
+}
+/* ========================= */
+/* ===== LARGE DESKTOP ===== */
+/* ========================= */
+@media (min-width: 1400px) {
+/* Does NOT work below 1400px */
+  .textA {
+    font-size: 68px;
+  }
+
+  .textB {
+    font-size: 32px;
+    max-width: 65%;
+  }
+
+  button {
+    width: 280px;
+    height: 56px;
+    font-size: 24px;
+  }
+}
+
+/* ========================= */
+/* ===== LAPTOP (1024) ===== */
+/* ========================= */
+@media (max-width: 1280px) {
+  /* Does NOT work above 1280px */
+  .textA {
+    font-size: 54px;
+  }
+
+  .textB {
+    font-size: 26px;
+    max-width: 75%;
+  }
+
+  button {
+    width: 240px;
+    height: 50px;
+    font-size: 20px;
+  }
+}
+
+/* ========================= */
+/* ===== TABLET (768) ===== */
+/* ========================= */
+@media (max-width: 1024px) {
+  .HomeA_dd2 {
+    padding: 0 30px;
+  }
+
+  .textA {
+    font-size: 44px;
+  }
+
+  .textB {
+    font-size: 22px;
+    max-width: 85%;
+  }
+
+  button {
+    width: 220px;
+    height: 48px;
+    font-size: 18px;
+  }
+}
+
+/* ========================= */
+/* ===== MOBILE LARGE ===== */
+/* ========================= */
+@media (max-width: 768px) {
+  .textA {
+    font-size: 34px;
+  }
+
+  .textB {
+    font-size: 18px;
+    max-width: 100%;
+  }
+
+  button {
+    width: 200px;
+    height: 44px;
+    font-size: 16px;
+  }
+
+  .slick-dots {
+    bottom: 10px;
+  }
+}
+
+/* ========================= */
+/* ===== MOBILE SMALL ===== */
+/* ========================= */
+@media (max-width: 480px) {
+  .HomeA_dd2 {
+    padding: 0 16px;
+  }
+
+  .textA {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  .textB {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  button {
+    width: 180px;
+    height: 40px;
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,164 @@
+.Card {
+
+  height: 480px;
+  background-color: #ffffff;
+  border: 2px solid rgb(2, 2, 255);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.Card:hover {
+  transform: translateY(-8px);
+}
+
+.img {
+  width: 100%;
+  height: 220px;
+  border-radius: 12px;
+}
+
+.content {
+  padding: 20px;
+}
+
+.content p {
+  font-size: 14px;
+}
+
+.content button {
+  width: 130px;
+  height: 35px;
+}
+/* ================= BASE CARD ================= */
+.Card {
+  width: 350px;
+  height: 480px;
+  background-color: #ffffff;
+  border: 2px solid rgb(2, 2, 255);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  margin: auto;
+}
+
+.Card:hover {
+  transform: translateY(-8px);
+}
+
+/* ================= IMAGE ================= */
+.img {
+  width: 100%;
+  height: 220px;
+  border-radius: 12px;
+}
+
+/* ================= CONTENT ================= */
+.content {
+  padding: 20px;
+}
+
+.content p {
+  font-size: 14px;
+}
+
+.content button {
+  width: 130px;
+  height: 35px;
+}
+
+
+/* ---------- Large Desktop (≥1280px) ---------- */
+@media (min-width: 1280px) {
+  .Card {
+    width: 360px;
+    height: 490px;
+  }
+}
+
+/* ---------- Laptop (1024px – 1279px) ---------- */
+@media (max-width: 1279px) {
+  .Card {
+    width: 320px;
+    height: 460px;
+  }
+
+  .img {
+    height: 210px;
+  }
+}
+
+/* ---------- Tablet (768px – 1023px) ---------- */
+@media (max-width: 1023px) {
+  .Card {
+    width: 90%;
+    height: auto;
+  }
+
+  .img {
+    height: 200px;
+  }
+
+  .content {
+    padding: 16px;
+  }
+
+  .content p {
+    font-size: 13px;
+  }
+}
+
+/* ---------- Mobile Large (481px – 767px) ---------- */
+@media (max-width: 767px) {
+  .Card {
+    width: 100%;
+    height: auto;
+  }
+
+  .img {
+    height: 190px;
+  }
+
+  .content h2 {
+    font-size: 16px;
+  }
+
+  .content p {
+    font-size: 13px;
+  }
+
+  .content button {
+    width: 120px;
+    height: 34px;
+  }
+}
+
+/* ---------- Mobile Small (≤480px) ---------- */
+@media (max-width: 480px) {
+  .Card {
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  .img {
+    height: 170px;
+  }
+
+  .content {
+    padding: 14px;
+  }
+
+  .content h2 {
+    font-size: 15px;
+  }
+
+  .content p {
+    font-size: 12px;
+  }
+
+  .content button {
+    width: 110px;
+    height: 32px;
+    font-size: 13px;
+  }
+}

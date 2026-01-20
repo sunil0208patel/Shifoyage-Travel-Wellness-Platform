@@ -1,0 +1,490 @@
+.contact-page {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===== Choose Section ===== */
+.Choose {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.socaldiv {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.socal {
+  padding: 3rem;
+  border-radius: 20px;
+  width: 300px;
+  height: 400px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+ 
+}
+
+.socal::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--gradient-color-1), var(--gradient-color-2));
+}
+
+/* Individual card colors */
+.phone-card {
+   display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  --gradient-color-1: #003bfb;
+  --gradient-color-2: #8b5cf6;
+  background: linear-gradient(135deg, #b6d6ff 0%, #ffffff 100%);
+   box-shadow: 2px 5px 30px rgba(1, 135, 252, 0.94);
+}
+
+.email-card {
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  --gradient-color-1: #ffae00;
+  --gradient-color-2: #ffeb0c;
+  background: linear-gradient(135deg, #f8e4b0 0%, #ffffff 100%);
+   box-shadow: 2px 5px 30px rgba(234, 209, 83, 0.849);
+}
+
+.whatsapp-card {
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  --gradient-color-1: #48ff00;
+  --gradient-color-2: #16a34a;
+  background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%);
+   box-shadow: 2px 5px 30px rgba(97, 170, 98, 0.94);
+}
+
+.socal:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(1, 10, 254, 0.15);
+}
+
+.icon-container {
+  
+  width: 70px;
+  height: 70px;
+  border-radius: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgb(0, 216, 227);
+}
+
+.contact-btn {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.659);
+  font-weight: 600;
+  padding: 6px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.phone-btn {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+}
+
+.email-btn {
+  background: linear-gradient(135deg, #ffae00, #dea41d);
+}
+
+.whatsapp-btn {
+  background: linear-gradient(135deg, #5cff98, #16a34a);
+}
+
+.contact-btn:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* ===== Message / Form ===== */
+.Message {
+  padding: 5rem 2rem;
+  background: white;
+  text-align: center;
+}
+
+.messform {
+  max-width: 700px;
+  margin: 3rem auto 0;
+}
+
+.SendMess,
+.textMessage {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  background: #f8fafc;
+}
+
+.SendMess:focus,
+.textMessage:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+}
+
+.textMessage {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3);
+}
+
+/* ===== Reach Section ===== */
+.Reach {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.helps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.hel1 {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  width: 320px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 2px 5px 30px rgb(0, 0, 0);
+}
+
+.hel1:hover {
+  transform: translateY(-15px);
+  box-shadow: 2px 5px 40px rgb(9, 55, 240);
+}
+
+.icon-wrapper {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+/* ===== Info Section ===== */
+.visit {
+  margin-top: 4rem;
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.info-con {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 20px;
+  width: 320px;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  box-shadow: 0 10px 30px rgb(0, 0, 0);
+  transition: all 0.3s ease;
+}
+
+.info-con:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 162, 255, 0.953);
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ===== FAQ ===== */
+.Questions {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #ffffff 100%, #ffffff 100%);
+  color: rgb(0, 0, 0);
+}
+
+.Question1 {
+  background: rgba(255, 255, 255, 0.05);
+  max-width: 800px;
+  margin: 1.5rem auto;
+  padding: 1.5rem 2rem;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 4px solid #3b82f6;
+  text-align: left;
+}
+
+.Question1:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(10px);
+  border-left-color: #60a5fa;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .Choose,
+  .Message,
+  .Reach,
+  .Questions {
+    padding: 3rem 1rem;
+  }
+
+  .socal {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .helps,
+  .socaldiv,
+  .info {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .hel1,
+  .info-con {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .Question1 {
+    padding: 1.2rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .socal {
+    padding: 2rem 1.5rem;
+    height: auto;
+    min-height: 220px;
+  }
+
+  .contact-btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+/* =====================================================
+   Mobile S (≤ 480px)
+===================================================== */
+@media (max-width: 480px) {
+
+  .Choose,
+  .Message,
+  .Reach,
+  .Questions {
+    padding: 2.5rem 1rem;
+  }
+
+  .socal {
+    width: 100%;
+    height: auto;
+    padding: 2rem 1.5rem;
+  }
+
+  .icon-container {
+    width: 55px;
+    height: 55px;
+  }
+
+  .contact-btn {
+    font-size: 0.9rem;
+    padding: 0.7rem 1.2rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  .messform {
+    margin-top: 2rem;
+  }
+
+  .SendMess,
+  .textMessage {
+    font-size: 0.95rem;
+    padding: 0.9rem 1.2rem;
+  }
+
+  .hel1,
+  .info-con {
+    width: 100%;
+    padding: 1.8rem 1.5rem;
+  }
+
+  .Question1 {
+    padding: 1rem 1.2rem;
+  }
+}
+
+/* =====================================================
+   Mobile M (≤ 600px)
+===================================================== */
+@media (max-width: 600px) {
+
+  .socaldiv,
+  .helps,
+  .info {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .socal {
+    max-width: 420px;
+  }
+
+  .hel1,
+  .info-con {
+    max-width: 420px;
+  }
+
+  .Message h1 {
+    font-size: 1.4rem;
+  }
+
+  .Reach h1 {
+    font-size: 2rem;
+  }
+}
+
+/* =====================================================
+   Mobile L (≤ 767px)
+===================================================== */
+@media (max-width: 767px) {
+
+  .Choose p {
+    font-size: 1.4rem;
+  }
+
+  .socal {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  }
+
+  .hel1:hover,
+  .info-con:hover {
+    transform: none;
+  }
+
+  .Question1:hover {
+    transform: none;
+  }
+}
+
+/* =====================================================
+   Tablet S (768px – 900px)
+===================================================== */
+@media (min-width: 768px) and (max-width: 900px) {
+
+  .socaldiv,
+  .helps,
+  .info {
+    gap: 2rem;
+  }
+
+  .socal {
+    width: 280px;
+    height: 380px;
+  }
+
+  .hel1,
+  .info-con {
+    width: 300px;
+  }
+
+  .Message h1 {
+    font-size: 1.8rem;
+  }
+}
+
+/* =====================================================
+   Tablet M (901px – 1024px)
+===================================================== */
+@media (min-width: 901px) and (max-width: 1024px) {
+
+  .socal {
+    width: 290px;
+  }
+
+  .hel1 {
+    width: 310px;
+  }
+
+  .info-con {
+    width: 310px;
+  }
+}
+
+/* =====================================================
+   Tablet L (1025px – 1200px)
+===================================================== */
+@media (min-width: 1025px) and (max-width: 1200px) {
+
+  .socal {
+    width: 300px;
+  }
+
+  .hel1,
+  .info-con {
+    width: 320px;
+  }
+}

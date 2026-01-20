@@ -1,0 +1,251 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* ================= VARIABLES ================= */
+:root {
+  --primary: #197df0;
+  --secondary: #4bee00;
+  --danger: #e63946;
+  --light-bg: #f9f9f9;
+  --dark-shadow: rgba(0, 0, 0, 0.35);
+}
+
+/* ================= COMMON ================= */
+a {
+  text-decoration: none;
+}
+
+input,
+button {
+  outline: none;
+}
+
+/* ================= LOGIN PAGE ================= */
+.fordive {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  padding: 20px;
+}
+
+/* Tilt card */
+.formdiv {
+  background: linear-gradient(135deg, #0047ff, #1e90ff);
+  width: 420px;
+  height: 580px;
+  padding: 22px;
+  border-radius: 18px;
+  border-left: 3px solid var(--secondary);
+  border-bottom: 4px solid var(--secondary);
+  transform: rotate(-4deg);
+  box-shadow: -12px 14px 30px var(--dark-shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Actual form */
+.form {
+  width: 100%;
+  height: 100%;
+  background: var(--light-bg);
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transform: rotate(4deg);
+  border-top: 3px solid var(--secondary);
+  border-right: 3px solid var(--secondary);
+  box-shadow: 0 18px 28px rgba(0, 0, 0, 0.3);
+}
+
+.form h2 {
+  text-align: center;
+  color: var(--primary);
+  font-size: 30px;
+}
+
+.formlable {
+  font-size: 15px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Inputs */
+.forminput {
+  height: 46px;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 2px solid #cfcfcf;
+  transition: 0.25s ease;
+}
+
+.forminput:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(25, 125, 240, 0.25);
+}
+
+/* Button */
+.forbtn {
+  height: 48px;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #197df0, #0d5bd8);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.forbtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(25, 125, 240, 0.5);
+}
+
+/* Links */
+.formp {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.formp a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Footer */
+.form-footer {
+  margin-top: auto;
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+/* Errors */
+.input-error {
+  border-color: var(--danger);
+}
+
+.error-text {
+  color: var(--danger);
+  font-size: 13px;
+}
+
+/* ================= REGISTER ================= */
+.div1regi {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.div2regi {
+  width: 460px;
+  background: linear-gradient(135deg, #0047ff, #1e90ff);
+  border-radius: 22px;
+  padding: 24px;
+}
+
+.formregi {
+  width: 100%;
+  background: var(--light-bg);
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Register inputs */
+.input-style {
+  padding: 11px 12px;
+  border-radius: 8px;
+  border: 2px solid #d1d1d1;
+  background-color: #f2f2f2;
+}
+
+.input-style:focus {
+  background-color: #fff;
+  border-color: var(--primary);
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+
+/* Mobile S */
+@media (max-width: 480px) {
+  .formdiv,
+  .div2regi {
+    width: 100%;
+    height: auto;
+    transform: none;
+  }
+
+  .form {
+    padding: 22px;
+    transform: none;
+  }
+
+  .form h2 {
+    font-size: 24px;
+  }
+}
+
+/* Mobile M */
+@media (max-width: 600px) {
+  .formdiv {
+    width: 95%;
+  }
+
+  .formp {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
+
+/* Mobile L */
+@media (max-width: 767px) {
+  .formdiv {
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+  }
+
+  .form {
+    gap: 14px;
+  }
+}
+
+/* Tablet S */
+@media (min-width: 768px) and (max-width: 900px) {
+  .formdiv {
+    width: 440px;
+    height: auto;
+  }
+}
+
+/* Tablet M */
+@media (min-width: 901px) and (max-width: 1024px) {
+  .formdiv {
+    width: 460px;
+  }
+}
+
+/* Tablet L */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .formdiv {
+    width: 480px;
+  }
+}

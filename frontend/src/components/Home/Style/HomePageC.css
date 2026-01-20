@@ -1,0 +1,208 @@
+/* =========================
+   BASE STYLES
+========================= */
+.homec {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* Cards container */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Card */
+.card1 {
+  width: 260px;
+  height: 320px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  border-radius: 16px;
+  backdrop-filter: blur(4px);
+}
+
+/* Card text */
+.card1 h1 {
+  text-align: center;
+}
+
+.card1 p {
+  font-size: 15px;
+  width: 100%;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Icon */
+.icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.icontext {
+  font-size: 24px;
+}
+
+/* Video cards */
+video.card1 {
+  object-fit: cover;
+}
+
+/* Text Section */
+.homec > div h1 {
+  text-align: center;
+}
+
+.homec > div p {
+  max-width: 1000px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* =========================
+   MOBILE S (≤480px)
+========================= */
+@media (max-width: 480px) {
+  .homec {
+    gap: 40px;
+    padding: 20px 12px;
+  }
+
+  .card1 {
+    width: 90%;
+    height: auto;
+  }
+
+  .card1 p {
+    font-size: 14px;
+  }
+
+  .homec h1 {
+    font-size: 1.6rem;
+  }
+
+  .homec p {
+    font-size: 1rem;
+  }
+
+  video.card1 {
+    width: 90%;
+    height: 220px;
+  }
+}
+
+/* =========================
+   MOBILE L (≤767px)
+========================= */
+@media (max-width: 767px) {
+  .cards {
+    gap: 16px;
+  }
+
+  .card1 {
+    width: 280px;
+  }
+
+  .homec h1 {
+    font-size: 2rem;
+  }
+
+  .homec p {
+    font-size: 1.1rem;
+  }
+}
+
+/* =========================
+   TABLET (768px – 1024px)
+========================= */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .card1 {
+    width: 300px;
+    height: 340px;
+  }
+
+  .card1 p {
+    font-size: 15px;
+  }
+
+  video.card1 {
+    width: 300px;
+    height: 260px;
+  }
+
+  .homec h1 {
+    font-size: 2.6rem;
+  }
+
+  .homec p {
+    font-size: 1.3rem;
+  }
+}
+
+/* =========================
+   LAPTOP (1025px – 1440px)
+========================= */
+@media (min-width: 1025px) {
+  .card1 {
+    width: 280px;
+    height: 330px;
+  }
+
+  .homec h1 {
+    font-size: 3rem;
+  }
+
+  .homec p {
+    font-size: 1.4rem;
+  }
+}
+
+/* =========================
+   LARGE SCREENS (≥1440px)
+========================= */
+@media (min-width: 1440px) {
+  .homec {
+    max-width: 1600px;
+  }
+
+  .card1 {
+    width: 320px;
+    height: 360px;
+  }
+
+  .homec h1 {
+    font-size: 3.5rem;
+  }
+
+  .homec p {
+    font-size: 1.5rem;
+  }
+}
+
+/* =========================
+   TOUCH DEVICES FIX
+========================= */
+@media (hover: none) {
+  .card1:hover {
+    transform: none;
+  }
+}

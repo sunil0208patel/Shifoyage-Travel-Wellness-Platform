@@ -1,0 +1,764 @@
+/* Trips Container */
+.trips-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+  padding: 40px 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+  color: #111;
+}
+
+/* Trip Card */
+.trip-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+  position: relative;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+.trip-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.trip-img {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.7));
+}
+
+.heart-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.heart-icon:hover {
+  transform: scale(1.2);
+  color: #ff4757;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: linear-gradient(135deg, #ff6b6b, #ff4757);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+  font-size: 14px;
+  z-index: 2;
+}
+
+.discount-icon {
+  font-size: 16px;
+}
+
+.price-tag {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: white;
+  padding: 10px 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  z-index: 2;
+}
+
+.current-price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.original-price {
+  font-size: 14px;
+  color: #666;
+  text-decoration: line-through;
+  margin-top: 2px;
+}
+
+.trip-content {
+  padding: 25px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.trip-header {
+  margin-bottom: 15px;
+}
+
+.trip-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.star-icon {
+  color: #ffd700;
+  font-size: 16px;
+}
+
+.reviews {
+  color: #666;
+  font-size: 13px;
+}
+
+.desc {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.info {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.info span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.explore-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-align: center;
+}
+
+.explore-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Trip Details Page */
+.trip-details-page {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.back-btn {
+  position: fixed;
+  top: 30px;
+  left: 30px;
+  color: rgb(42, 4, 255);
+  background: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  transform: translateX(-5px);
+  background: #667eea;
+  color: white;
+}
+
+.trip-hero {
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-img {
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-img::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.7), transparent 60%);
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 60px;
+  left: 60px;
+  color: white;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero-badges {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.category-badge {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.discount-badge-large {
+  background: linear-gradient(135deg, #ff6b6b, #ff4757);
+  padding: 8px 20px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.hero-meta {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.hero-meta span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.star-icon-filled {
+  color: #ffd700;
+  font-size: 24px;
+}
+
+.rating-value {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.reviews-count {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.trip-details-container {
+  max-width: 1200px;
+  margin: -80px auto 0;
+  padding: 0 20px;
+  position: relative;
+  z-index: 3;
+  color: #111;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.details-left {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.description-section h2,
+.highlights-section h2,
+.includes-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+.description-section p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+.highlight-icon {
+  width: 24px;
+  height: 24px;
+  background: #667eea;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.includes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.include-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f0f7ff;
+  border-radius: 8px;
+}
+
+.include-icon {
+  color: #10b981;
+  font-weight: bold;
+}
+
+.details-right {
+  position: sticky;
+  top: 40px;
+}
+
+.pricing-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 2px solid #e2e8f0;
+}
+
+.pricing-header {
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.pricing-header h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.price-display {
+  display: flex;
+  align-items: baseline;
+  gap: 15px;
+}
+
+.original-price-large {
+  font-size: 24px;
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+.current-price-large {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+.save-text {
+  background: #10b981;
+  color: white;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.pricing-options {
+  margin-bottom: 30px;
+}
+
+.pricing-option {
+  border: 2px solid #e2e8f0;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pricing-option.selected {
+  border-color: #667eea;
+  background: #f8fafc;
+}
+
+.option-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.option-selector {
+  margin-top: 5px;
+}
+
+.selector-dot {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.selector-dot.selected {
+  border-color: #667eea;
+  background: #667eea;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.2);
+}
+
+.option-info h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #1a1a1a;
+}
+
+.option-desc {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.option-price {
+  text-align: right;
+  margin-left: auto;
+}
+
+.price-amount {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  display: block;
+}
+
+.price-per {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.option-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.feature-tag {
+  background: #e2e8f0;
+  color: #475569;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.pricing-actions {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.wishlist-btn {
+  background: white;
+  border: 2px solid #e2e8f0;
+  color: #64748b;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.wishlist-btn:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.book-now-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.book-now-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.discount-note {
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  border: 2px solid #fbbf24;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #92400e;
+}
+
+.tag-icon {
+  font-size: 20px;
+}
+
+.Maps {
+  padding: 40px 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .trips-wrapper {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .trip-details-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .details-right {
+    position: static;
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .trips-wrapper {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  
+  .hero-content {
+    left: 20px;
+    bottom: 40px;
+    max-width: 90%;
+  }
+  
+  .hero-content h1 {
+    font-size: 28px;
+  }
+  
+  .hero-meta {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .highlights-grid,
+  .includes-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .pricing-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Animation for card loading */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.trip-card {
+  animation: fadeInUp 0.6s ease-out forwards;
+  animation-delay: calc(var(--index, 0) * 0.1s);
+  opacity: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .trips-wrapper {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  .trip-card {
+    height: auto;
+  }
+  .trip-details-container {
+    grid-template-columns: 1fr;
+    margin: 20px auto 0;
+    gap: 30px;
+  }
+  .details-right {
+    position: static;
+    margin-top: 40px;
+  }
+  .hero-img {
+    height: 400px;
+  }
+
+}
+
+@media (max-width: 768px) {
+  body,
+  input,
+  button,
+  p,
+  span {
+    font-size: 14px;
+  }
+  .trips-wrapper {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  .hero-content {
+    left: 20px;
+    bottom: 40px;
+    max-width: 90%;
+  }
+  .hero-content h1 {
+    font-size: 28px;
+  }
+  .hero-meta {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+  }
+  .highlights-grid,
+  .includes-grid {
+    grid-template-columns: 1fr;
+  }
+  .pricing-actions {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .trip-hero {
+    height: 350px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  body,
+  input,
+  button,
+  p,
+  span {
+    font-size: 12px;
+  }
+  .trips-wrapper {
+    padding: 10px;
+  }
+  .hero-content h1 {
+    font-size: 22px;
+  }
+  .trip-hero {
+    height: 300px;
+  }
+  .pricing-card {
+    padding: 20px;
+  }
+  .option-info h4 {
+    font-size: 16px;
+  }
+  .option-desc {
+    font-size: 12px;
+  }
+
+}
+
